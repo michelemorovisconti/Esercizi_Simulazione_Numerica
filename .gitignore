@@ -1,0 +1,5 @@
+*.o
+*.exe
+seed.out
+.DS_Store
+.ipynb_checkpoints/
